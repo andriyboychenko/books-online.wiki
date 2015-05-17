@@ -1,4 +1,4 @@
-### Create thumbnail image
+### Create thumbnail image (Scale image)
 
 This functionality is used to resize original image according to the thumbnail rules. It means that according to defined maximum width and height values, this function will scale the image
 
