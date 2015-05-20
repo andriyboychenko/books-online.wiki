@@ -38,3 +38,5 @@ $(".image-centered").each(function() {
     });
 });
 ```
+The following image is an example of how the function above works:
+![](https://github.com/andriyboychenko/books-online/blob/master/catalogue/static/img/imagescale.png)
